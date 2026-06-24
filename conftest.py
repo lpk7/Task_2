@@ -4,13 +4,9 @@ from methods.order_methods import OrderMethods
 import helpers
 from data import UserData
 
-# from methods.order_methods import OrderMethods
-
-# import helpers
-
 
 @pytest.fixture(scope="function")
-def user_methods(request):
+def user_methods():
     user_methods = UserMethods()
     return user_methods
 
@@ -25,7 +21,7 @@ def user(user_methods):
 
 
 @pytest.fixture(scope="function")
-def order_methods(request):
+def order_methods():
     order_methods = OrderMethods()
     return order_methods
 

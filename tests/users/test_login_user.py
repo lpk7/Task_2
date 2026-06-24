@@ -2,11 +2,6 @@ import pytest
 import allure
 from data import UserData, UserResponse
 
-# Логин пользователя:
-# логин под существующим пользователем,
-# логин с неверным логином и паролем.
-
-
 class TestLoginUser:
 
     @allure.title("Успешная авторизация пользователя")
